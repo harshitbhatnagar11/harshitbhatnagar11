@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Computer Science undergraduate focused on frontend web development, currently building responsive web projects and strengthening my JavaScript skills. I work with HTML, CSS, Bootstrap, Git, and GitHub, and I am actively learning cybersecurity fundamentals and secure web practices. I am interested in collaborating on web development and beginner-friendly open-source projects, and I am seeking internship or entry-level opportunities where I can apply my technical skills, learn from real-world projects, and grow as a professional developer.
+I am a Computer Science undergraduate focused on frontend web development, currently building responsive web projects. I work with HTML, CSS, Bootstrap, Git, and GitHub, and I am actively learning cybersecurity fundamentals and secure web practices. I am interested in collaborating on web development and beginner-friendly open-source projects, and I am seeking internship or entry-level opportunities where I can apply my technical skills, learn from real-world projects, and grow as a professional developer.
 
 
 ## 🌐 Socials:
